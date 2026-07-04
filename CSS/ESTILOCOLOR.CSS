@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    background-color: #fcebbe;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+nav {
+    background-color: #333;
+    overflow: hidden;
+}
+main {
+   background-color: #cccfff;
+    padding: 20px;
+}
+h1{background-color: #e6e6e6;
+    color: white;
+    padding: 20px;
+    text-align: center;}
+    h2{
+        background-color: #666666;
+    }
+    div{
+        background-color: #8cc63f;
+        padding: 20px;
+    }
+    p{
+        background-color: #f6fe00;
+        color: white;
+        padding: 20px;
+        text-align: center;
+    }
+    footer{
+        background-color: #754c00;
+        color: white;
+        padding: 20px;
+        text-align: center;
+    }
+    article{
+        border: #f79300; border-style:dashed;
+    }
+    section{
+        border: #009200; border-style:dashed;
+    }
